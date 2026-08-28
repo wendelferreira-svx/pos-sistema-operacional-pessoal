@@ -1,0 +1,13 @@
+# Normaliza fim de linha do texto no repositório, mantendo CRLF no Windows
+* text=auto eol=lf
+*.md text eol=lf
+
+# Binários: nunca aplicar conversão de fim de linha nem tentar diff textual
+*.png binary
+*.pdf binary
+*.docx binary
+*.mp4 binary
+
+# Documentação: não contar as imagens/documentos na detecção de linguagem
+images/* linguist-documentation
+docs/* linguist-documentation
