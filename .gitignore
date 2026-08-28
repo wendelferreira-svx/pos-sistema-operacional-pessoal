@@ -1,0 +1,9 @@
+# Vídeo-pitch hospedado no YouTube: https://youtu.be/UP2s2ZuXWD8
+Video-Pitch.mp4
+
+# Arquivos temporários
+*.bak
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
